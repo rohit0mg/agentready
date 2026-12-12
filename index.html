@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentReady — AI Agent &amp; LLM Readiness Setup for SaaS</title>
+  <meta name="description" content="Make your website discoverable and readable by ChatGPT, Claude, Perplexity, and AI agents with llms.txt, AI crawler rules, and Schema.org JSON-LD." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #121826;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent2: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .logo { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #06121f;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .hero { padding: 48px 0 32px; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 2.3rem; line-height: 1.18; margin: 0 0 14px; letter-spacing: -0.03em; }
+    .sub { color: var(--muted); font-size: 1.08rem; max-width: 680px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 28px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    .section-title { font-size: 1.4rem; margin: 44px 0 14px; }
+    .gen-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    @media (max-width: 640px) { .row { grid-template-columns: 1fr; } h1 { font-size: 1.8rem; } }
+    input, textarea {
+      width: 100%;
+      background: #0b0f19;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    pre {
+      background: #060911;
+      border: 1px solid var(--border);
+      padding: 14px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      color: #d1fae5;
+      margin-top: 14px;
+    }
+    .price { font-size: 1.6rem; font-weight: 700; margin: 8px 0; color: var(--accent2); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Agent<span>Ready</span></div>
+      <a class="btn" href="mailto:bilalnimtala@gmail.com?subject=AI%20Agent%20Readiness%20Audit%20Request">Request Free Audit</a>
+    </header>
+
+    <section class="hero">
+      <div class="badge">llms.txt + AI Crawler Rules + JSON-LD</div>
+      <h1>Make your SaaS readable by ChatGPT, Claude, and Perplexity.</h1>
+      <p class="sub">
+        Most SaaS sites are built for browsers, not AI agents. Without <code>/llms.txt</code>, clean AI crawler rules in <code>/robots.txt</code>, and Schema.org <code>JSON-LD</code>, AI assistants guess or skip your pricing and product pages.
+      </p>
+      <a class="btn" href="#generator">Try Instant llms.txt Generator</a>
+      <a class="btn secondary" href="https://github.com/rohit0mg/agentready" style="margin-left: 8px;">View Open Scanner CLI</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. /llms.txt &amp; /llms-full.txt</h3>
+        <p>Structured Markdown indexes so LLMs read your exact product description, pricing, docs, and API endpoints without scraping noise.</p>
+      </div>
+      <div class="card">
+        <h3>2. AI Crawler Access</h3>
+        <p>Explicit <code>robots.txt</code> directives for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and Google-Extended.</p>
+      </div>
+      <div class="card">
+        <h3>3. Schema.org JSON-LD</h3>
+        <p>Verified <code>SoftwareApplication</code>, <code>Organization</code>, and <code>FAQPage</code> structured data for accurate AI citations.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="generator">Instant llms.txt Preview Generator</h2>
+    <div class="gen-box">
+      <div class="row">
+        <input id="siteName" type="text" placeholder="Product Name (e.g. Acme SaaS)" value="Acme SaaS" />
+        <input id="siteUrl" type="text" placeholder="Website URL (e.g. https://acmesaas.com)" value="https://acmesaas.com" />
+      </div>
+      <input id="siteDesc" type="text" placeholder="One-line description of what your product does" value="AI-powered workflow automation for finance and operations teams." style="margin-bottom: 12px;" />
+      <button class="btn" onclick="buildLlms()">Generate llms.txt</button>
+      <pre id="output"></pre>
+    </div>
+
+    <h2 class="section-title">Simple Setup Packages</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Free 60-Second Audit</h3>
+        <div class="price">$0</div>
+        <p>Full scan of your live domain for <code>/llms.txt</code>, AI bot rules, and JSON-LD, plus a custom draft <code>llms.txt</code> ready to deploy.</p>
+      </div>
+      <div class="card">
+        <h3>Starter Readiness</h3>
+        <div class="price">₹2,999 / $39</div>
+        <p>Custom <code>/llms.txt</code>, verified <code>/robots.txt</code> AI crawler setup, and clean OpenGraph + meta alignment delivered via PR or zip.</p>
+      </div>
+      <div class="card">
+        <h3>Full AI Agent Pack</h3>
+        <div class="price">₹7,999 / $99</div>
+        <p>Everything in Starter plus <code>/llms-full.txt</code>, full Schema.org <code>JSON-LD</code> (Organization + SoftwareApplication + FAQ), and re-scan verification.</p>
+      </div>
+    </div>
+
+    <footer>
+      <div>AgentReady — Built for modern SaaS &amp; developer tools.</div>
+      <div>Contact: <a href="mailto:bilalnimtala@gmail.com" style="color: var(--accent);">bilalnimtala@gmail.com</a></div>
+    </footer>
+  </div>
+
+  <script>
+    function buildLlms() {
+      const name = document.getElementById("siteName").value.trim() || "Your Product";
+      const url = (document.getElementById("siteUrl").value.trim() || "https://example.com").replace(/\/+$/, "");
+      const desc = document.getElementById("siteDesc").value.trim() || "Official product documentation and overview.";
+      const txt = `# ${name}\n\n> ${desc}\n\n## Key Pages\n- [Homepage](${url}/)\n- [Features](${url}/#features)\n- [Pricing](${url}/pricing)\n- [Documentation](${url}/docs)\n- [Contact](${url}/contact)\n`;
+      document.getElementById("output").textContent = txt;
+    }
+    buildLlms();
+  </script>
+</body>
+</html>
